@@ -1,3 +1,7 @@
 ## BuddyPress
 * Official plugin page: https://wordpress.org/plugins/buddypress/
 * Catalan translation at: https://translate.wordpress.org/projects/buddypress/2.2.x/ca/default
+
+## Activity Plus
+* Official plugin page: https://wordpress.org/plugins/buddypress-activity-plus/
+* Catalan translation at: https://translate.wordpress.org/projects/wp-plugins/buddypress-activity-plus/stable/ca/default
