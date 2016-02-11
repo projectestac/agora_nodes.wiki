@@ -4,4 +4,4 @@
 
 2. Afegir remot del repositori Oficial de Wordpress i anomenar-lo upstream:
 
- git remote add upstream https://github.com/WordPress/WordPress
+ git remote add upstream https://github.com/WordPress/WordPress.git
