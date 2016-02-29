@@ -12,4 +12,4 @@
 
 ## BuddyPress Moderation
 * Official plugin page: https://wordpress.org/plugins/bp-moderation/
-* Catalan translation at: -
+* Catalan translation at: Not available (translated by us)
