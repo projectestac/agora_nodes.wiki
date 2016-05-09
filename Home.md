@@ -1,6 +1,7 @@
 ## WordPress
 * Official page: https://wordpress.org/download/
 * Catalan translation at: https://translate.wordpress.org/locale/ca
+* Repository; https://github.com/WordPress/WordPress
 
 ## BuddyPress
 * Official plugin page: https://wordpress.org/plugins/buddypress/
